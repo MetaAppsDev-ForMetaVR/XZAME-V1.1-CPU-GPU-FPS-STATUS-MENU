@@ -1,6 +1,7 @@
 # XZAME-V1.1-CPU-GPU-FPS-STATUS-MENU
 A Python-Made ui that has cpu gpu and fps status (the fps updates every milisecond)
-INSTRUCTIONS:
+-------------
+0. INSTRUCTIONS:
 You need Python 3.15.2 or any version
 press enter 2 times to eject code
 right click then go to update speed and select match display refresh rate to match your display fps
